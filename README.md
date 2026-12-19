@@ -4,7 +4,10 @@ Explore the Orion Nebula on your Windows desktop. Hover over a star for five sec
 
 **[Download the portable Windows x64 ZIP](https://github.com/joyarzun/roman-background/releases/latest/download/Roman-Background-win-x64.zip)** · [All releases](https://github.com/joyarzun/roman-background/releases)
 
-![Orion Nebula in Roman Background](https://raw.githubusercontent.com/joyarzun/roman-background/main/docs/overview.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/overview.png">
+  <img src="docs/roman-zoom.gif" width="100%" alt="Hovering over the Orion Nebula zooms in to reveal individual stars and a light-year ruler. Moving the pointer away restores the full view.">
+</picture>
 
 ## Run on Windows
 
