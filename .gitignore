@@ -1,0 +1,19 @@
+# NASA downloads and per-image workspaces
+/Roman.jpg
+/Roman.jpeg
+/Images/
+
+# Compiled applications, caches and release packages
+*.exe
+*.pdb
+*.tiles
+*.tiles.partial
+*.zip
+/dist/
+
+# Local diagnostics
+/checks/*.log
+/checks/*.png
+/checks/readme-example-*/
+Thumbs.db
+Desktop.ini
